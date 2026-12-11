@@ -11,7 +11,7 @@
     '<noscript>',
     '<div id="noscript">',
     '<div class="noscript-box">',
-    '<p><img src="/wp-content/themes/mmi/images/logo.png" alt="株式会社マン・マシンインターフェース"></p>',
+    '<p><img src="/wp-content/uploads/2021/07/logo-n.svg" alt="株式会社マン・マシンインターフェース"></p>',
     "<p>Javascript が無効に設定されています。<br>Javascript を有効にして頂き、当サイトをお楽しみください。</p>",
     "</div>",
     "</div>",
@@ -32,7 +32,6 @@
     '<scr' + 'ipt type="text/javascript" src="/wp-includes/js/jquery/jquery.form.min.js?ver=4.2.1" id="jquery-form-js"></scr' + 'ipt>',
     '<scr' + 'ipt type="text/javascript" src="/wp-content/plugins/contact-form-7-add-confirm/includes/js/scripts.js?ver=5.1" id="contact-form-7-confirm-js"></scr' + 'ipt>',
     '<scr' + 'ipt type="text/javascript" src="/wp-content/themes/mmi/js/navigation.js?ver=20151215" id="rnworks-navigation-js"></scr' + 'ipt>',
-    '<scr' + 'ipt type="text/javascript" src="/wp-content/themes/mmi/js/skip-link-focus-fix.js?ver=20151215" id="rnworks-skip-link-focus-fix-js"></scr' + 'ipt>',
-    '<scr' + 'ipt type="text/javascript" src="/wp-includes/js/wp-embed.min.js?ver=5.8" id="wp-embed-js"></scr' + 'ipt>'
+    '<scr' + 'ipt type="text/javascript" src="/wp-content/themes/mmi/js/skip-link-focus-fix.js?ver=20151215" id="rnworks-skip-link-focus-fix-js"></scr' + 'ipt>'
   );
 })();

@@ -1,4 +1,4 @@
-// 各ページの <head> にベタ貼りされていた共通リンク群（フィード、wp-block-library
+// 各ページの <head> にベタ貼りされていた共通リンク群（wp-block-library
 // 系の CSS、テーマ CSS、jQuery、favicon、Web フォント、共通 footer.js など）を
 // document.write でまとめて出力する。
 //
@@ -18,8 +18,6 @@ function headCommon(opts) {
   opts = opts || {};
   var lines = [
     '<link rel="dns-prefetch" href="//s.w.org">',
-    '<link rel="alternate" type="application/rss+xml" title="株式会社マン・マシンインターフェース &raquo; フィード" href="https://www.mmi-sc.co.jp/feed">',
-    '<link rel="alternate" type="application/rss+xml" title="株式会社マン・マシンインターフェース &raquo; コメントフィード" href="https://www.mmi-sc.co.jp/comments/feed">',
     '<link rel="stylesheet" id="wp-block-library-css" href="/wp-includes/css/dist/block-library/style.min.css?ver=5.8" type="text/css" media="all">',
     '<link rel="stylesheet" id="contact-form-7-css" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.4.1" type="text/css" media="all">',
     '<link rel="stylesheet" id="contact-form-7-confirm-css" href="/wp-content/plugins/contact-form-7-add-confirm/includes/css/styles.css?ver=5.1" type="text/css" media="all">',
@@ -46,7 +44,6 @@ function headCommon(opts) {
   lines.push(
     '<scr' + 'ipt type="text/javascript" src="/wp-includes/js/jquery/jquery.min.js?ver=3.6.0" id="jquery-core-js"></scr' + 'ipt>',
     '<scr' + 'ipt type="text/javascript" src="/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.3.2" id="jquery-migrate-js"></scr' + 'ipt>',
-    '<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="/wp-includes/wlwmanifest.xml">',
     '<style type="text/css">.site-title,.site-description{position:absolute;clip:rect(1px,1px,1px,1px);}</style>',
     '<link rel="icon" href="/wp-content/uploads/2021/07/cropped-icon-32x32.png" sizes="32x32">',
     '<link rel="icon" href="/wp-content/uploads/2021/07/cropped-icon-192x192.png" sizes="192x192">',
